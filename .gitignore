@@ -1,0 +1,25 @@
+# Maven target folder
+/target/
+
+# VS Code settings
+.vscode/
+
+# IntelliJ IDEA files
+*.iml
+.idea/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Maven wrapper files
+.mvn/wrapper/maven-wrapper.jar
+
+# Temporary files
+*.tmp
